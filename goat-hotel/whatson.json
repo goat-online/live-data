@@ -1,26 +1,6 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "events": [
-    {
-      "date": "2026-11-29",
-      "day": "Sunday",
-      "time": "2:00pm",
-      "title": "Cantorion Gogledd Cymru: open rehearsal (visitors welcome)",
-      "venue": "St Mary's Church Hall, Betws-y-Coed",
-      "category": "live-music",
-      "url": "https://www.cantoriongogleddcymru.co.uk/rehearsals",
-      "welsh": true
-    },
-    {
-      "date": "2026-11-29",
-      "day": "Sunday",
-      "time": "4:30pm",
-      "title": "Côr Meibion Colwyn: Tree of Lights carols",
-      "venue": "The Prom, Rhos-on-Sea",
-      "category": "live-music",
-      "url": "https://www.cormeibioncolwyn.co.uk/schedule-of-events/",
-      "welsh": true
-    },
     {
       "date": "2026-11-30",
       "day": "Monday",
@@ -83,6 +63,16 @@
       "venue": "The Motorsport Lounge",
       "category": "live-music",
       "url": "https://www.songkick.com/concerts/43461914-shoehorn-at-motorsport-lounge"
+    },
+    {
+      "date": "2026-12-06",
+      "day": "Sunday",
+      "time": "2:00pm",
+      "title": "Cantorion Gogledd Cymru: open rehearsal (visitors welcome)",
+      "venue": "The Memorial Hall, Betws-y-Coed",
+      "category": "live-music",
+      "url": "https://www.cantoriongogleddcymru.co.uk/rehearsals",
+      "welsh": true
     },
     {
       "date": "2026-12-06",
