@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "events": [
     {
       "date": "2026-12-04",
@@ -119,6 +119,33 @@
       "venue": "The Cottage Loaf",
       "category": "live-music",
       "url": "https://the-cottageloaf.co.uk/"
+    },
+    {
+      "date": "2026-12-12",
+      "day": "Saturday",
+      "time": "1:00pm",
+      "title": "Elliw Jones: live Christmas performance (Merry Mostyn Street, free)",
+      "venue": "Victoria Centre, Llandudno",
+      "category": "live-music",
+      "url": "https://www.visitconwy.org.uk/whats-on/merry-mostyn-street-llandudno-p593951"
+    },
+    {
+      "date": "2026-12-12",
+      "day": "Saturday",
+      "time": "7:00pm",
+      "title": "Christmas carols and crib exhibition (Merry Mostyn Street, free)",
+      "venue": "Holy Trinity Church, Llandudno",
+      "category": "market",
+      "url": "https://www.visitconwy.org.uk/whats-on/merry-mostyn-street-llandudno-p593951"
+    },
+    {
+      "date": "2026-12-13",
+      "day": "Sunday",
+      "time": "All day",
+      "title": "Victoria Centre Christmas Markets (Merry Mostyn Street, free)",
+      "venue": "Victoria Centre, Llandudno",
+      "category": "market",
+      "url": "https://www.visitconwy.org.uk/whats-on/merry-mostyn-street-llandudno-p593951"
     },
     {
       "date": "2026-12-14",
@@ -265,6 +292,15 @@
       "venue": "LC Drink & Dine",
       "category": "quiz",
       "url": "https://www.lcdrinkandwinellandudno.co.uk/"
+    },
+    {
+      "date": "2026-12-24",
+      "day": "Thursday",
+      "time": "5:45pm",
+      "title": "Christmas Eve in Conwy: carol singing in Lancaster Square, then Father Christmas and fireworks",
+      "venue": "Lancaster Square, Conwy",
+      "category": "market",
+      "url": "https://www.conwytowncouncil.gov.uk/en/events/christmas-eve-conwy"
     }
   ]
 }
