@@ -1,24 +1,6 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "events": [
-    {
-      "date": "2026-12-04",
-      "day": "Friday",
-      "time": "Evening",
-      "title": "Live music",
-      "venue": "The Cottage Loaf",
-      "category": "live-music",
-      "url": "https://the-cottageloaf.co.uk/"
-    },
-    {
-      "date": "2026-12-04",
-      "day": "Friday",
-      "time": "Evening",
-      "title": "Shoehorn: live band (tickets)",
-      "venue": "The Motorsport Lounge",
-      "category": "live-music",
-      "url": "https://www.songkick.com/concerts/43461914-shoehorn-at-motorsport-lounge"
-    },
     {
       "date": "2026-12-06",
       "day": "Sunday",
