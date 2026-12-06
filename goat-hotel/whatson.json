@@ -1,15 +1,6 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "events": [
-    {
-      "date": "2026-12-06",
-      "day": "Sunday",
-      "time": "All day",
-      "title": "Victoria Centre Christmas Markets (Merry Mostyn Street, free)",
-      "venue": "Victoria Centre, Llandudno",
-      "category": "market",
-      "url": "https://www.visitconwy.org.uk/whats-on/merry-mostyn-street-llandudno-p593951"
-    },
     {
       "date": "2026-12-06",
       "day": "Sunday",
@@ -18,25 +9,6 @@
       "venue": "The Memorial Hall, Betws-y-Coed",
       "category": "live-music",
       "url": "https://www.cantoriongogleddcymru.co.uk/rehearsals",
-      "welsh": true
-    },
-    {
-      "date": "2026-12-06",
-      "day": "Sunday",
-      "time": "4:00pm",
-      "title": "Llandudno Christmas Parade (free)",
-      "venue": "Mostyn Street, Llandudno",
-      "category": "market",
-      "url": "https://www.visitconwy.org.uk/whats-on/merry-mostyn-street-llandudno-p593951"
-    },
-    {
-      "date": "2026-12-06",
-      "day": "Sunday",
-      "time": "6:00pm",
-      "title": "Mared Williams with Penderyn: Welsh singer, Christmas performance (free)",
-      "venue": "Providero, Llandudno",
-      "category": "live-music",
-      "url": "https://www.visitconwy.org.uk/whats-on/merry-mostyn-street-llandudno-p593951",
       "welsh": true
     },
     {
