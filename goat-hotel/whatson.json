@@ -1,24 +1,6 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "events": [
-    {
-      "date": "2026-12-12",
-      "day": "Saturday",
-      "time": "1:00pm",
-      "title": "Elliw Jones: live Christmas performance (Merry Mostyn Street, free)",
-      "venue": "Victoria Centre, Llandudno",
-      "category": "live-music",
-      "url": "https://www.visitconwy.org.uk/whats-on/merry-mostyn-street-llandudno-p593951"
-    },
-    {
-      "date": "2026-12-12",
-      "day": "Saturday",
-      "time": "7:00pm",
-      "title": "Christmas carols and crib exhibition (Merry Mostyn Street, free)",
-      "venue": "Holy Trinity Church, Llandudno",
-      "category": "market",
-      "url": "https://www.visitconwy.org.uk/whats-on/merry-mostyn-street-llandudno-p593951"
-    },
     {
       "date": "2026-12-13",
       "day": "Sunday",
@@ -191,6 +173,17 @@
       "venue": "Lancaster Square, Conwy",
       "category": "market",
       "url": "https://www.conwytowncouncil.gov.uk/en/events/christmas-eve-conwy"
+    },
+    {
+      "date": "2026-12-26",
+      "day": "Saturday",
+      "time": "11:30am",
+      "title": "Llandudno Lions Boxing Day Dip by the pier, fun on the prom from 10am (for Parkinson's UK Cymru)",
+      "venue": "Llandudno Promenade",
+      "category": "market",
+      "url": "https://nwsport.co.uk/2026/12/09/llandudno-lions-club-confirm-details-of-boxing-day-charity-dip/",
+      "lat": 53.32106,
+      "lon": -3.81798
     },
     {
       "date": "2026-12-29",
