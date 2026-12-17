@@ -1,43 +1,6 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "events": [
-    {
-      "date": "2026-12-16",
-      "day": "Wednesday",
-      "time": "7:30pm",
-      "title": "Côr Meibion Colwyn: Christmas carol concert with handbell ringers (free, donations welcome)",
-      "venue": "St John's Methodist Church, Llandudno",
-      "category": "live-music",
-      "url": "https://www.cormeibioncolwyn.co.uk/schedule-of-events/",
-      "welsh": true
-    },
-    {
-      "date": "2026-12-16",
-      "day": "Wednesday",
-      "time": "8:00pm",
-      "title": "Pub quiz",
-      "venue": "Llandudno FC Clubhouse",
-      "category": "quiz",
-      "url": "https://www.llandudnofc.co.uk/clubhouse"
-    },
-    {
-      "date": "2026-12-16",
-      "day": "Wednesday",
-      "time": "8:00pm",
-      "title": "Quiz night",
-      "venue": "LC Drink & Dine",
-      "category": "quiz",
-      "url": "https://www.lcdrinkandwinellandudno.co.uk/"
-    },
-    {
-      "date": "2026-12-16",
-      "day": "Wednesday",
-      "time": "8:00pm",
-      "title": "Open mic night",
-      "venue": "The Penrhyn Arms, Penrhynside",
-      "category": "live-music",
-      "url": "https://penrhynarms.com/"
-    },
     {
       "date": "2026-12-17",
       "day": "Thursday",
@@ -241,6 +204,15 @@
       "url": "https://ukmodelshops.co.uk/events/united-kingdom/conwy/llandudno/llandudno-toy-train-fair"
     },
     {
+      "date": "2026-12-27",
+      "day": "Sunday",
+      "time": "7:00pm",
+      "title": "Big Quiz of the Year 2026 (£5 per team)",
+      "venue": "The Castle Hotel, Conwy",
+      "category": "quiz",
+      "url": "https://castlewales.co.uk/upcoming-events/"
+    },
+    {
       "date": "2026-12-28",
       "day": "Monday",
       "time": "8:00pm",
@@ -366,6 +338,15 @@
       "category": "live-music",
       "url": "https://www.plygain.cymru/cy/dyddiadur",
       "welsh": true
+    },
+    {
+      "date": "2027-01-08",
+      "day": "Friday",
+      "time": "Evening",
+      "title": "Live music",
+      "venue": "The Cottage Loaf",
+      "category": "live-music",
+      "url": "https://the-cottageloaf.co.uk/"
     },
     {
       "date": "2027-02-08",
