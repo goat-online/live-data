@@ -1,24 +1,6 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "events": [
-    {
-      "date": "2026-12-17",
-      "day": "Thursday",
-      "time": "7:00pm",
-      "title": "The Big Fat Tappy Quiz: Christmas edition (teams of up to 8)",
-      "venue": "Wild Horse Taproom",
-      "category": "quiz",
-      "url": "https://wildhorsebrewing.co.uk/pages/booking"
-    },
-    {
-      "date": "2026-12-17",
-      "day": "Thursday",
-      "time": "7:30pm",
-      "title": "Llandudno Town Band: free Christmas concert",
-      "venue": "Holy Trinity Church, Llandudno",
-      "category": "live-music",
-      "url": "https://allevents.in/llandudno/a-christmas-carol-with-llandudno-town-band/200031094863005"
-    },
     {
       "date": "2026-12-18",
       "day": "Friday",
@@ -82,6 +64,24 @@
       "venue": "Conwy Comrades Club, Conwy",
       "category": "live-music",
       "url": "https://allevents.in/llandudno-junction/the-mighty-bike-christmas-special-2026/200031007208105"
+    },
+    {
+      "date": "2026-12-19",
+      "day": "Saturday",
+      "time": "8:30pm",
+      "title": "Blasta Roots: live music",
+      "venue": "The Penrhyn Arms, Penrhynside",
+      "category": "live-music",
+      "url": "https://allevents.in/llandudno/blasta-roots-live-at-the-penrhyn-arms/200031057198113"
+    },
+    {
+      "date": "2026-12-19",
+      "day": "Saturday",
+      "time": "9:30pm",
+      "title": "Bushman Deli: live music",
+      "venue": "The Irish Bar",
+      "category": "live-music",
+      "url": "https://allevents.in/llandudno/bushman-deli-live-at-the-irish-bar-llandudno/200030984710040"
     },
     {
       "date": "2026-12-20",
