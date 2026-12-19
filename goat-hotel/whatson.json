@@ -1,33 +1,6 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "events": [
-    {
-      "date": "2026-12-18",
-      "day": "Friday",
-      "time": "11:00am",
-      "title": "Christmas On The Quay: festive marquee by the harbour, family daytime sessions and 18+ evening parties Fri/Sat (tickets)",
-      "venue": "Conwy Quay, Conwy",
-      "category": "market",
-      "url": "https://www.tickettailor.com/events/conwyfest/2474290"
-    },
-    {
-      "date": "2026-12-18",
-      "day": "Friday",
-      "time": "6:30pm",
-      "title": "Dressed To Kill: Kiss tribute (tickets)",
-      "venue": "The Motorsport Lounge",
-      "category": "live-music",
-      "url": "https://www.eventbrite.co.uk/e/dressed-to-kill-kiss-tribute-llandudno-tickets-1996648021982"
-    },
-    {
-      "date": "2026-12-18",
-      "day": "Friday",
-      "time": "Evening",
-      "title": "Live music",
-      "venue": "The Cottage Loaf",
-      "category": "live-music",
-      "url": "https://the-cottageloaf.co.uk/"
-    },
     {
       "date": "2026-12-19",
       "day": "Saturday",
@@ -46,6 +19,15 @@
       "category": "live-music",
       "url": "https://www.cormeibioncolwyn.co.uk/schedule-of-events/",
       "welsh": true
+    },
+    {
+      "date": "2026-12-19",
+      "day": "Saturday",
+      "time": "6:00pm",
+      "title": "Castle View Christmas party: live music from Arthur Bryn (6pm) and False Alibi (9pm)",
+      "venue": "Castle View Bar & Restaurant, Deganwy",
+      "category": "live-music",
+      "url": "https://allevents.in/llandudno-junction/castle-view-christmas-party/200031101632923"
     },
     {
       "date": "2026-12-19",
