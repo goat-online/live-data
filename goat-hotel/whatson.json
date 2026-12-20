@@ -1,70 +1,6 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "events": [
-    {
-      "date": "2026-12-19",
-      "day": "Saturday",
-      "time": "11:00am",
-      "title": "Christmas On The Quay: festive marquee by the harbour, family daytime sessions and 18+ evening parties Fri/Sat (tickets)",
-      "venue": "Conwy Quay, Conwy",
-      "category": "market",
-      "url": "https://www.tickettailor.com/events/conwyfest/2474290"
-    },
-    {
-      "date": "2026-12-19",
-      "day": "Saturday",
-      "time": "5:30pm",
-      "title": "Côr Meibion Colwyn: Christmas singing at the pub",
-      "venue": "Pen y Bryn, Upper Colwyn Bay",
-      "category": "live-music",
-      "url": "https://www.cormeibioncolwyn.co.uk/schedule-of-events/",
-      "welsh": true
-    },
-    {
-      "date": "2026-12-19",
-      "day": "Saturday",
-      "time": "6:00pm",
-      "title": "Castle View Christmas party: live music from Arthur Bryn (6pm) and False Alibi (9pm)",
-      "venue": "Castle View Bar & Restaurant, Deganwy",
-      "category": "live-music",
-      "url": "https://allevents.in/llandudno-junction/castle-view-christmas-party/200031101632923"
-    },
-    {
-      "date": "2026-12-19",
-      "day": "Saturday",
-      "time": "6:30pm",
-      "title": "The Last Privateers: album launch and Christmas party (tickets from £5)",
-      "venue": "The Motorsport Lounge",
-      "category": "live-music",
-      "url": "https://www.eventbrite.co.uk/e/the-last-privateers-foot-to-the-floor-album-launch-christmas-party-tickets-2003777849488"
-    },
-    {
-      "date": "2026-12-19",
-      "day": "Saturday",
-      "time": "7:00pm",
-      "title": "The Mighty Bike: Christmas special (covers band and singalongs)",
-      "venue": "Conwy Comrades Club, Conwy",
-      "category": "live-music",
-      "url": "https://allevents.in/llandudno-junction/the-mighty-bike-christmas-special-2026/200031007208105"
-    },
-    {
-      "date": "2026-12-19",
-      "day": "Saturday",
-      "time": "8:30pm",
-      "title": "Blasta Roots: live music",
-      "venue": "The Penrhyn Arms, Penrhynside",
-      "category": "live-music",
-      "url": "https://allevents.in/llandudno/blasta-roots-live-at-the-penrhyn-arms/200031057198113"
-    },
-    {
-      "date": "2026-12-19",
-      "day": "Saturday",
-      "time": "9:30pm",
-      "title": "Bushman Deli: live music",
-      "venue": "The Irish Bar",
-      "category": "live-music",
-      "url": "https://allevents.in/llandudno/bushman-deli-live-at-the-irish-bar-llandudno/200030984710040"
-    },
     {
       "date": "2026-12-20",
       "day": "Sunday",
@@ -247,6 +183,15 @@
       "venue": "The Penrhyn Arms, Penrhynside",
       "category": "live-music",
       "url": "https://penrhynarms.com/"
+    },
+    {
+      "date": "2026-12-31",
+      "day": "Thursday",
+      "time": "6:30pm",
+      "title": "New Year's Eve with Han and Fran: live singing, buffet and disco (tickets from £59)",
+      "venue": "St George's Hotel",
+      "category": "live-music",
+      "url": "https://stgeorgeswales.co.uk/celebration-events/ticketed-events/new-years-eve-with-han-and-fran/"
     },
     {
       "date": "2026-12-31",
