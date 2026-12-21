@@ -1,25 +1,6 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "events": [
-    {
-      "date": "2026-12-20",
-      "day": "Sunday",
-      "time": "11:00am",
-      "title": "Christmas On The Quay: festive marquee by the harbour, family daytime sessions and 18+ evening parties Fri/Sat (tickets)",
-      "venue": "Conwy Quay, Conwy",
-      "category": "market",
-      "url": "https://www.tickettailor.com/events/conwyfest/2474290"
-    },
-    {
-      "date": "2026-12-20",
-      "day": "Sunday",
-      "time": "7:30pm",
-      "title": "Côr Meibion Colwyn: last carols of the year",
-      "venue": "St John's Church, Old Colwyn",
-      "category": "live-music",
-      "url": "https://www.cormeibioncolwyn.co.uk/schedule-of-events/",
-      "welsh": true
-    },
     {
       "date": "2026-12-21",
       "day": "Monday",
@@ -274,6 +255,15 @@
       "venue": "The Cottage Loaf",
       "category": "live-music",
       "url": "https://the-cottageloaf.co.uk/"
+    },
+    {
+      "date": "2027-01-11",
+      "day": "Monday",
+      "time": "7:00pm",
+      "title": "Conwy Folk Club: singers' night",
+      "venue": "Conwy Comrades Club, Conwy",
+      "category": "live-music",
+      "url": "https://www.conwyfolkclub.org.uk/"
     },
     {
       "date": "2027-02-08",
