@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "events": [
     {
       "date": "2026-12-26",
@@ -237,6 +237,15 @@
       "venue": "The Penrhyn Arms, Penrhynside",
       "category": "live-music",
       "url": "https://penrhynarms.com/"
+    },
+    {
+      "date": "2027-01-15",
+      "day": "Friday",
+      "time": "Evening",
+      "title": "Live music",
+      "venue": "The Cottage Loaf",
+      "category": "live-music",
+      "url": "https://the-cottageloaf.co.uk/"
     },
     {
       "date": "2027-02-08",
