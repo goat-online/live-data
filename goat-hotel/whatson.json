@@ -1,24 +1,6 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "events": [
-    {
-      "date": "2026-12-27",
-      "day": "Sunday",
-      "time": "10:30am",
-      "title": "Llandudno Toy & Train Fair, 10:30am to 3:30pm (£3.50 adults, £1 children)",
-      "venue": "Venue Cymru",
-      "category": "market",
-      "url": "https://ukmodelshops.co.uk/events/united-kingdom/conwy/llandudno/llandudno-toy-train-fair"
-    },
-    {
-      "date": "2026-12-27",
-      "day": "Sunday",
-      "time": "7:00pm",
-      "title": "Big Quiz of the Year 2026 (£5 per team)",
-      "venue": "The Castle Hotel, Conwy",
-      "category": "quiz",
-      "url": "https://castlewales.co.uk/upcoming-events/"
-    },
     {
       "date": "2026-12-28",
       "day": "Monday",
@@ -226,6 +208,15 @@
       "venue": "The Cottage Loaf",
       "category": "live-music",
       "url": "https://the-cottageloaf.co.uk/"
+    },
+    {
+      "date": "2027-01-18",
+      "day": "Monday",
+      "time": "7:00pm",
+      "title": "Conwy Folk Club: singers' night",
+      "venue": "Conwy Comrades Club, Conwy",
+      "category": "live-music",
+      "url": "https://www.conwyfolkclub.org.uk/"
     },
     {
       "date": "2027-02-08",
