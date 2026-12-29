@@ -1,15 +1,6 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "events": [
-    {
-      "date": "2026-12-28",
-      "day": "Monday",
-      "time": "8:00pm",
-      "title": "Live jazz night",
-      "venue": "The Penrhyn Arms, Penrhynside",
-      "category": "live-music",
-      "url": "https://penrhynarms.com/"
-    },
     {
       "date": "2026-12-29",
       "day": "Tuesday",
@@ -217,6 +208,24 @@
       "venue": "Conwy Comrades Club, Conwy",
       "category": "live-music",
       "url": "https://www.conwyfolkclub.org.uk/"
+    },
+    {
+      "date": "2027-01-19",
+      "day": "Tuesday",
+      "time": "8:30pm",
+      "title": "Pub quiz (a hard one, and good fun)",
+      "venue": "Castle View Bar & Restaurant, Deganwy",
+      "category": "quiz",
+      "url": "https://castleviewpub.com/"
+    },
+    {
+      "date": "2027-01-19",
+      "day": "Tuesday",
+      "time": "9:00pm",
+      "title": "Music quiz night",
+      "venue": "Kings Head Pub",
+      "category": "quiz",
+      "url": "https://www.facebook.com/KingsHeadPubLlandudnoNW/"
     },
     {
       "date": "2027-02-08",
