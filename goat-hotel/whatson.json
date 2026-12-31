@@ -1,33 +1,6 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "events": [
-    {
-      "date": "2026-12-30",
-      "day": "Wednesday",
-      "time": "8:00pm",
-      "title": "Pub quiz",
-      "venue": "Llandudno FC Clubhouse",
-      "category": "quiz",
-      "url": "https://www.llandudnofc.co.uk/clubhouse"
-    },
-    {
-      "date": "2026-12-30",
-      "day": "Wednesday",
-      "time": "8:00pm",
-      "title": "Quiz night",
-      "venue": "LC Drink & Dine",
-      "category": "quiz",
-      "url": "https://www.lcdrinkandwinellandudno.co.uk/"
-    },
-    {
-      "date": "2026-12-30",
-      "day": "Wednesday",
-      "time": "8:00pm",
-      "title": "Open mic night",
-      "venue": "The Penrhyn Arms, Penrhynside",
-      "category": "live-music",
-      "url": "https://penrhynarms.com/"
-    },
     {
       "date": "2026-12-31",
       "day": "Thursday",
