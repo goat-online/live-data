@@ -1,23 +1,14 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "events": [
     {
-      "date": "2026-12-31",
-      "day": "Thursday",
-      "time": "6:30pm",
-      "title": "New Year's Eve with Han and Fran: live singing, buffet and disco (tickets from £59)",
-      "venue": "St George's Hotel",
-      "category": "live-music",
-      "url": "https://stgeorgeswales.co.uk/celebration-events/ticketed-events/new-years-eve-with-han-and-fran/"
-    },
-    {
-      "date": "2026-12-31",
-      "day": "Thursday",
-      "time": "9:30pm",
-      "title": "New Year's Eve live music in the bar (no tickets needed)",
+      "date": "2027-01-01",
+      "day": "Friday",
+      "time": "Evening",
+      "title": "Live music",
       "venue": "The Cottage Loaf",
       "category": "live-music",
-      "url": "https://the-cottageloaf.co.uk/new-years-eve"
+      "url": "https://the-cottageloaf.co.uk/"
     },
     {
       "date": "2027-01-04",
@@ -208,6 +199,15 @@
       "venue": "The Penrhyn Arms, Penrhynside",
       "category": "live-music",
       "url": "https://penrhynarms.com/"
+    },
+    {
+      "date": "2027-01-22",
+      "day": "Friday",
+      "time": "Evening",
+      "title": "Live music",
+      "venue": "The Cottage Loaf",
+      "category": "live-music",
+      "url": "https://the-cottageloaf.co.uk/"
     },
     {
       "date": "2027-02-08",
